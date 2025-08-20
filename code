@@ -1,0 +1,84 @@
+#include <iostream>
+#include <stdio.h>
+
+using namespace std;
+void hungerVariables(){
+    auto hunger=0;
+    int full=1;
+    bool snack=0,meal=0;
+}
+
+void requestData(int &hunger) {
+    cout<<"This will help you decide whether you should eat a snack or meal\n";
+    cout<<"How bad is your hunger on a scale of one to 10\n";
+    cin>>hunger;
+}
+
+void snackOrMeal(int &hunger,bool &meal,bool &snack){
+    switch (hunger)
+    {
+    case 1:
+        cout<<"Eat a snack";
+        snack=0;
+        break;
+    case 2:
+        cout<<"Eat a snack";
+        snack=0;
+        break;
+    case 3:
+        cout<<"Eat a snack";
+        snack=0;
+        break;
+    case 4:
+        cout<<"Eat a snack";
+        snack=0;
+        break;
+    
+    case 5:
+        cout<<"Eat a snack";
+        meal=0;
+        break;
+    
+    case 6:
+        cout<<"Eat a meal";
+        meal=0;
+        break;
+    
+    case 7:
+        cout<<"Eat a meal";
+        meal=0;
+        break;
+
+    case 8:
+        cout<<"Eat a meal";
+        meal=0;
+        break;
+    
+    case 9:
+        cout<<"Eat a meal";
+        meal=0;
+        break;
+    
+    case 10:
+        cout<<"Eat a meal";
+        meal=0;
+        break;
+    
+    default:
+        break;
+    }
+
+}
+
+
+int main(){
+    auto hunger=0;
+    int full=1;
+    bool snack=0,meal=0;
+
+   hungerVariables();
+   requestData(hunger);
+   snackOrMeal(hunger,meal,snack);
+
+    return 0;
+}
